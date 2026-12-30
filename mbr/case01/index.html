@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Case File 01 · The Last Trick at the Marlowe</title>
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #14110d; color: #efe6d2; font-family: "Courier Prime", monospace; }
+.wrap { max-width: 640px; margin: 0 auto; padding: 28px 18px 60px; }
+.imp { letter-spacing: .35em; font-size: 12px; color: #c9a45c; text-align: center; }
+h1 { font-family: "Special Elite", monospace; font-weight: 400; text-align: center; font-size: 30px; margin: 8px 0 4px; }
+.sub { text-align: center; color: #a89d86; font-size: 14px; margin-bottom: 26px; }
+.card { background: #d8b878; color: #2b2010; border-radius: 4px; padding: 16px 18px; margin: 16px 0; box-shadow: 0 3px 10px rgba(0,0,0,.5); position: relative; }
+.card.hl { outline: 3px solid #e0412f; }
+.tag { display: inline-block; font-size: 11px; letter-spacing: .14em; background: #2b2010; color: #d8b878; padding: 2px 8px; border-radius: 2px; }
+.card h2 { font-family: "Special Elite", monospace; font-weight: 400; margin: 8px 0 2px; font-size: 21px; }
+.card p { margin: 0 0 10px; font-size: 14px; }
+audio { width: 100%; }
+a.btn { display: inline-block; background: #2b2010; color: #f3e6c4; text-decoration: none; padding: 10px 14px; border-radius: 3px; font-weight: 700; }
+.foot { text-align: center; color: #7d725e; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="imp">MIDNIGHT BOOK RUN</div>
+<h1>Case File 01</h1>
+<div class="sub">The Last Trick at the Marlowe &middot; extra evidence for book owners</div>
+
+<div class="card" id="june"><span class="tag">EVIDENCE &middot; AUDIO</span><h2>June's voicemail to you</h2>
+<p>Left on your phone the morning the envelope arrived.</p>
+<audio controls preload="none" src="audio/case01-june-message.mp3"></audio></div>
+
+<div class="card" id="call"><span class="tag">EVIDENCE &middot; AUDIO</span><h2>The 911 call, 9:06 PM</h2>
+<p>City Police Communications recording, case #26-03142.</p>
+<audio controls preload="none" src="audio/case01-911-call.mp3"></audio></div>
+
+<div class="card" id="voicemail"><span class="tag">EVIDENCE &middot; AUDIO</span><h2>Silas's last voicemail to June</h2>
+<p>Saved on June's phone. Friday, March 13, 11:52 PM.</p>
+<audio controls preload="none" src="audio/case01-silas-voicemail.mp3"></audio></div>
+
+<div class="card" id="pack"><span class="tag">PRINTABLE</span><h2>Evidence Pack</h2>
+<p>Every cut-out piece plus fresh worksheets, so you never have to cut your book. Print single-sided at Actual size / 100%.</p>
+<a class="btn" href="case01-evidence-pack.pdf" download>Download the Evidence Pack (PDF)</a></div>
+
+<div class="foot">No spoilers here. The answers stay in the sealed folder at the back of your book.</div>
+</div>
+<script>
+const id = location.hash.slice(1); const el = id && document.getElementById(id);
+if (el) { el.classList.add("hl"); el.scrollIntoView({behavior: "smooth", block: "center"}); }
+</script>
+</body>
+</html>
