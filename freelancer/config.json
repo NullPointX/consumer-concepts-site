@@ -1,5 +1,10 @@
 {
   "foundingOpen": true,
   "users": 0,
-  "goal": 100
+  "goal": 100,
+  "ios": {
+    "foundingOpen": false,
+    "users": 0,
+    "goal": 100
+  }
 }
